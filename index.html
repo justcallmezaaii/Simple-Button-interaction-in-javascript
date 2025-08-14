@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Button Activity 2</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo+Play:wght@200..1000&family=VT323&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="shortcut icon" href="https://cdn-icons-png.flaticon.com/512/189/189001.png" >
+  <script defer src="script.js"></script>
+  <style>
+    html, body {
+      min-height: 100%;
+      text-align: center;
+    }
+    body {
+      color: black;
+      background: linear-gradient(45deg, #d2ffde, #ceefff, #ded1ff);
+      padding: 20px;
+    }
+    h1, h2, h3, p, button {
+      font-family: "VT323", monospace;
+    }
+    h1, h2{
+      font-size: 25px;
+      line-height: 0.5;
+    }
+    h3{
+      font-size: 30px;
+      font-family: cairo play;
+    }
+    p{
+      font-size: 20px;
+    }
+    button {
+      background: white;
+      border: 2px solid #ffc55b;
+      border-radius: 10px;
+      min-height: 30px;
+      padding: 0 20px;
+      cursor: pointer;
+      font-size: 20px;
+      margin: 10px;
+    }
+    button:hover{
+      background: #ffc55b;
+      border: 2px solid #ffffff;
+      color: #4d4949;
+    }
+    img {
+      border: 2px solid #ffc65b7a;
+      border-radius: 20px;
+      background-color: #ffc65b41;
+      width: 400px;
+    }
+    #contentDiv {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <h1>Button Activity 2</h1>
+  <h2>ZAIREN V. LAPID</h2>
+
+  <button id="showBtn">Show More</button>
+
+  <div id="contentDiv">
+    <h3 id="pokeName">Absol</h3>
+    <img id="pokeImage" src="https://unite.pokemon.com/images/pokemon/absol/stat/stat-absol.png" alt="Pokemon" />
+    <p id="pokeDescription">
+      Absol is a Pokémon that can close the distance in an instant and deal massive amounts of damage.
+    </p>
+    <br />
+    <button id="changeBtn">Change Content</button>
+    <button id="backBtn">Back</button>
+  </div>
+</body>
+</html>
